@@ -285,6 +285,8 @@
     lora
 
     # apps
+    constrict
+    curtail
     localsend
     vlc
     rustdesk-flutter
@@ -329,7 +331,7 @@
     postgresql
     go
     nodejs_26
-    unstable.python314
+    unstable.python315
     unstable.zed-editor
     bubblewrap # For Zed agent sandboxing
     nixd # nix LSP
