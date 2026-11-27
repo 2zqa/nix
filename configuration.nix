@@ -312,6 +312,7 @@
     # (callPackage ./derivations/touchhle.nix { })
     (callPackage ./derivations/voipgrid-install-deps.nix { uv = unstable.uv; })
     (callPackage ./derivations/vault-login.nix { })
+    (callPackage ./derivations/update-author.nix { })
 
     # development
     glab
