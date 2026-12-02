@@ -151,6 +151,11 @@
       vl = "vault-login";
     };
 
+    interactiveShellInit = ''
+      # Show all completion candidates immediately when ambiguous
+      bind "set show-all-if-ambiguous on"
+    '';
+
     promptInit = ''
       # Provide a nice prompt if the terminal supports it.
       if [ "$TERM" != "dumb" ] || [ -n "$INSIDE_EMACS" ]; then
@@ -174,6 +179,8 @@
     defaultEditor = true;
     vimAlias = true;
   };
+
+  environment.localBinInPath = true;
 
   # Enable fingerprint.
   services.fprintd.enable = true;
