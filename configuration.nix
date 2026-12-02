@@ -271,25 +271,18 @@
   ];
   environment.systemPackages = with pkgs; [
     tree
-    android-tools
     wl-clipboard
     neovim
     chezmoi
     ddcutil
     ffmpeg
     yt-dlp
-    adw-gtk3
+    adw-gtk3 # For Firefox corner radius
     rclone
-    filen-cli
     fuse3
-    killall
     zip
     unzip
     jq
-    scrcpy
-
-    # fonts
-    lora
 
     # apps
     constrict
@@ -298,11 +291,8 @@
     vlc
     rustdesk-flutter
     gradia
-    inkscape
-    popsicle
+    # popsicle
     libreoffice
-    eyedropper
-    showtime
     gnome-obfuscate
     gnome-sound-recorder
     clapgrep
@@ -334,18 +324,14 @@
     gnumake
     just
     just-lsp
-    natscli
     unstable.uv
     postgresql
     go
     nodejs_26
     unstable.python315
     unstable.zed-editor
-    bubblewrap # For Zed agent sandboxing
     nixd # nix LSP
     nixfmt
-    basedpyright
-    # unstable.vscodium
   ];
 
   # This value determines the NixOS release from which the default
