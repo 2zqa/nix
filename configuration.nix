@@ -132,7 +132,7 @@
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.marijnk = {
     isNormalUser = true;
-    description = "2zqa Kok";
+    description = "2zqa";
     extraGroups = [
       "networkmanager"
       "wheel"
