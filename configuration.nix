@@ -228,10 +228,10 @@
     };
   };
 
-  services.journald.extraConfig = ''
-    SystemMaxUse=500M
-    MaxRetentionSec=1month
-  '';
+  services.journald.settings.Journal = {
+    SystemMaxUse = "500M";
+    MaxRetentionSec = "1month";
+  };
   services.flatpak.enable = true;
 
   # Allow Docker containers to reach host services

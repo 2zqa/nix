@@ -1,10 +1,10 @@
-default:
-    git add derivations/ modules/
-    sudo nixos-rebuild --flake ~/nix#lonepine switch
+default: sudo
+    git add derivations/ modules/ configuration.nix
+    nixos-rebuild --sudo --flake ~/nix#lonepine switch
 
 update: sudo celeste
     nix flake update
-    sudo nixos-rebuild --flake ~/nix#lonepine switch
+    nixos-rebuild --sudo --flake ~/nix#lonepine switch
 
 upgrade: update
 
@@ -18,4 +18,4 @@ celeste:
     nix-store --add-fixed sha256 ~/Documenten/celeste-linux.zip
 
 dry-build:
-    sudo nixos-rebuild dry-build --flake ~/nix#lonepine
+    nixos-rebuild --sudo dry-build --flake ~/nix#lonepine

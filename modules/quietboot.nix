@@ -1,6 +1,6 @@
 {
   boot = {
-    initrd.systemd.enable = true;
+
     plymouth.enable = true;
 
     # Commented options I found online, but seemingly aren't needed for quiet boot
