@@ -283,6 +283,7 @@
     zip
     unzip
     jq
+    yq
 
     # apps
     constrict
@@ -312,6 +313,7 @@
     (callPackage ./derivations/update-author.nix { })
 
     # development
+    natscli
     glab
     open-policy-agent
     javaPackages.compiler.temurin-bin.jdk-25
