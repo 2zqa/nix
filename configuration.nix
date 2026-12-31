@@ -284,6 +284,7 @@
     unzip
     jq
     yq
+    htop
 
     # apps
     constrict
